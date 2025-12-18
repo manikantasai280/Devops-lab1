@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Example</title>
+    <style>
+        body {
+            background: radial-gradient( circle at top, #2b2b2b, #0f0f0f, #000000);
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            margin: 0;
+        }
+        
+        form {
+            background: #ffffff;
+            width: 320px;
+            padding: 25px;
+            margin: 100px auto;
+            border-radius: 14px;
+            /* 🔑 THIS makes it visible */
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(255, 255, 255, 0.3);
+        }
+        
+        label {
+            color: #222;
+            font-weight: 600;
+        }
+        
+        input[type="text"] {
+            background-color: #f7f7f7;
+            color: #111;
+            border: 1px solid #bbb;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="">
+        <label for="input">Input:</label>
+        <input type="text" name="input" id="input"><br><br>
+
+        <label for="fname">Father Name:</label>
+        <input type="text" name="fname" id="fname"><br><br>
+
+        <label for="mname">Mother Name:</label>
+        <input type="text" name="mname" id="mname"><br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" id="male" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" name="gender" id="female" value="Female">
+        <label for="female">Female</label><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>
